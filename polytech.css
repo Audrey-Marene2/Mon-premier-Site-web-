@@ -1,0 +1,64 @@
+body{
+    margin: 0px;
+    padding: 0px;
+    font-family: tahoma;
+   
+}
+header{
+  background: url("audrey9.jpg");
+  background-repeat: no-repeat;
+  background-position: bottom;
+  background-size: 1700px;
+  
+}
+header div{
+  text-align: left;
+  size: 10px;
+}
+nav li{
+  
+  list-style: none;
+  background-color: whitesmoke;
+}
+nav ul li{
+  float: left;
+  position: relative;
+}
+.b{
+  display: none;
+}
+nav{
+  width: 100%;
+  background-color:whitesmoke;
+ 
+ 
+}
+nav ul ::after{
+  content:"" ;
+  display: block;
+  clear: both;
+}
+nav a{
+  display: inline-block;
+  text-decoration: none;
+
+}
+nav ul li a{
+   padding: 20px 100px ;
+
+}
+ nav li:hover.b {
+   display: inline-block;
+   position: absolute;
+   top: 100%;
+   left: 0px;
+   padding: 0px;
+   z-index:1000 ;
+ }
+ .b li{
+   border-bottom: 1px solid gray;
+   padding: 15px 30px;
+   font-size: 13px;
+   color: aqua;
+   width: 270px;
+ }

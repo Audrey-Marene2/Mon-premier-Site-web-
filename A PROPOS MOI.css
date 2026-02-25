@@ -1,0 +1,33 @@
+body{
+    font-size: 22PX;
+    background-color: rgb(0, 204, 255);
+}
+.container{
+    display: flex;
+    overflow: hidden;
+    width: 100%;
+    position: absolute;
+    bottom: 10%;
+    transform: translateY(-50%);
+}
+.texte{
+    white-space: nowrap;
+    font-size: 50px;
+    animation: scrollTexte 5s linear infinite;
+}
+.t1{
+    color: whitesmoke;
+
+}
+.t2{
+    color: whitesmoke;
+
+}
+@keyframes scrollTexte{
+    0%{
+        transform: translate3d(0,0);
+    }
+    100%{
+        transform: translate(-100%,0);
+    }
+}

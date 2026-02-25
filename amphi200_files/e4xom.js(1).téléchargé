@@ -1,0 +1,6 @@
+// source --> https://facsciences.uy1.cm/wp-content/plugins/wcp-contact-form/agp-core/assets/repeater/js/main.js?ver=5.4.2 
+(function($) {  
+    $(document).ready(function() { 
+        
+    });
+})(jQuery);

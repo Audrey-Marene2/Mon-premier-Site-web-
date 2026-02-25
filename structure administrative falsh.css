@@ -1,0 +1,14 @@
+body{
+    font-size: 22px;
+}
+h1{
+    background-color: rgb(195, 0, 255);
+    border-radius: 20%;
+}
+h2{
+    background-color:  rgb(138, 107, 139);
+}
+
+header{
+    text-align: center;
+}

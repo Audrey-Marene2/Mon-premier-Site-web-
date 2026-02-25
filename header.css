@@ -1,0 +1,36 @@
+body{
+    font-family: "tahoma";
+    margin: 0px;
+    background: url("audrey5.JPG");
+   
+    background-repeat: no-repeat;
+    background-size: 1550px;
+   
+}
+h1{
+    font-size: 6em;
+    text-align: center;
+    color: black;
+}
+div button{
+    text-align: center;
+    font-size: 1.25em;
+    background-color: blueviolet;
+    border: solid;
+border-radius: 10px;
+width: 500px;
+box-shadow: 1px;
+}
+div{
+    text-align: center;
+
+}
+a{
+    text-decoration: none;
+}
+ul{
+    text-decoration: none;
+}
+.img{
+    top: 100px; ;
+}
